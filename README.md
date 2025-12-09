@@ -1,0 +1,1 @@
+# Bottlefish's vcpkg registry
