@@ -1,18 +1,19 @@
 {
-    "name": "bottlefish-templates",
-    "version-string": "1.0.0",
-    "description": "A collection of templates for Bottlefish projects.",
-    "dependencies": [
-        "abseil",
-        {
-        "name": "eigen3",
-        "version>=": "3.4.1"
-        },
-        {
-        "name": "fmt",
-        "version>=": "12.0.0"
-        },
-        "fmt",
-        "cli11"
-    ]
+  "name": "bottlefish-templates",
+  "version": "1.0.1",
+  "description": "A collection of templates for Bottlefish projects.",
+  "homepage": "github.com/BottleFish326/bottlefish-templates",
+  "dependencies": [
+    "abseil",
+    "cli11",
+    {
+      "name": "eigen3",
+      "version>=": "3.4.1"
+    },
+    {
+      "name": "fmt",
+      "version>=": "12.0.0"
+    },
+    "fmt"
+  ]
 }

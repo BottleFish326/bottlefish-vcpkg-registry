@@ -4,7 +4,7 @@ include(vcpkg_cmake)
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO BottleFish326/bottlefish-templates
-    REF 1.0.0
+    REF 1.0.1
     SHA512 0
     HEAD_REF main
 )

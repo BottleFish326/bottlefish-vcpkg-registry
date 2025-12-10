@@ -1,0 +1,8 @@
+{
+  "default": {
+    "bottlefish-templates": {
+      "baseline": "1.0.1",
+      "port-version": 0
+    }
+  }
+}
